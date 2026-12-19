@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://banimaru1.github.io/sitemap.xml
+Sitemap: https://banimaru1.github.io/rezka-tools/sitemap.xml
